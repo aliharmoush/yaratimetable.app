@@ -3073,11 +3073,43 @@ table.whole.hv tbody tr:not(.w-focus) th.wl{color:#1E3A8A}
 .tp-nn{font-weight:800;color:#1D3A6B;font-size:13px;white-space:nowrap}
 .tp-take{flex-basis:100%;font-size:12.5px;color:#B45309;font-weight:800}
 .tp-newb{font-size:10.5px;background:#16A34A;color:#fff;border-radius:99px;padding:1px 7px;margin-inline-start:6px}
+
+/* ============ SIDE MENU: shrink to icons (desktop) ============ */
+.side-toggle{display:flex;align-items:center;gap:10px;margin:0 0 6px;padding:6px 10px;min-height:36px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:transparent;color:#DCE4F2;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;text-align:start}
+.side-toggle:hover{background:rgba(255,255,255,.07);color:#fff}
+[dir=ltr] .side-toggle svg{transform:scaleX(-1)}
+.side-toggle .nvt,.side-logout .nvt,.side .nvt{white-space:nowrap}
+@media (min-width:901px){
+  .shell .side{transition:flex-basis .18s ease}
+  .shell .side.mini{flex:0 0 66px;padding:8px 9px;align-items:center;overflow-x:hidden}
+  .shell .side.mini .side-school{justify-content:center;padding:4px 0 8px;width:100%}
+  .shell .side.mini .side-school .nm,.shell .side.mini .nvt{display:none}
+  .shell .side.mini .grp{font-size:0;margin:6px 8px;height:1px;width:34px;background:rgba(255,255,255,.14);padding:0;overflow:hidden}
+  .shell .side.mini a.nv{width:46px;padding:4px;justify-content:center;gap:0}
+  .shell .side.mini .side-toggle{width:44px;padding:6px;justify-content:center}
+  .shell .side.mini .side-logout{width:46px;justify-content:center;padding:8px 0}
+}
+
+/* ============ ENTRY SHEET: encouraging message box ============ */
+.es-msg{display:flex;align-items:flex-start;gap:12px;border-radius:12px;padding:8px 14px;margin:0 0 6px;border:1px solid}
+.es-msg-ic{width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;font-weight:800}
+.es-msg-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;line-height:1.5}
+.es-msg-tx>b{font-size:16px}
+.es-msg-tx>span{font-size:13.5px}
+.es-msg.start{background:#FFF7E0;border-color:#F5D27A;color:#7A4B00}.es-msg.start .es-msg-ic{background:#F5A623}
+.es-msg.half{background:#E8F0FF;border-color:#A9C2F5;color:#173B85}.es-msg.half .es-msg-ic{background:#2563EB}
+.es-msg.done{background:#E6F6EA;border-color:#8FD3A2;color:#14532D}.es-msg.done .es-msg-ic{background:#16A34A}
+.es-msg-bar{display:block;height:7px;border-radius:99px;background:#CFDCF7;overflow:hidden;max-width:420px;margin-top:3px}
+.es-msg-bar>span{display:block;height:100%;background:#2563EB;border-radius:99px}
+.es-msg-rem{background:#FFF7E0;border:1px solid #F5D27A;border-radius:10px;padding:6px 10px;font-size:13.5px;color:#7A4B00;margin-top:4px}
+.es-msg-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.es-msg-btns .btn{text-decoration:none}
+.es-msg-go{background:#16A34A!important;border-color:#16A34A!important;color:#fff!important}
 </style>
 </head>
 <body>
 <div id="root"></div>
 <noscript>YARA TIMETABLE requires JavaScript.</noscript>
-<script src="app.js?v=1795727438"></script>
+<script src="app.js?v=1797008939"></script>
 </body>
 </html>
