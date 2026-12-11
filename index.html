@@ -3112,11 +3112,26 @@ table.whole.hv tbody tr:not(.w-focus) th.wl{color:#1E3A8A}
 .es-tbl tr.es-new>th.es-row{background:#D3F0DC}
 .es-tbl tr.es-new>td{animation:esNew 2.4s ease-out 1}
 @keyframes esNew{0%{box-shadow:inset 0 0 0 999px rgba(22,163,74,.22)}100%{box-shadow:inset 0 0 0 999px rgba(22,163,74,0)}}
+
+/* ============ TEACHER COLOURS: one fixed, clear colour per teacher on every page (Dec 2026) ============ */
+/* timetable cards: light background + strong stripe + dark text (never white text on a light colour) */
+.tt-item.tcol{filter:none!important;border-inline-start-width:6px!important;border-inline-start-style:solid!important;border-inline-start-color:var(--tst,currentColor)!important;box-shadow:0 1px 2px rgba(15,30,58,.12)}
+.tt-item.tcol b,.tt-item.tcol span{color:inherit!important;text-shadow:none!important}
+.tt-item.tcol b{font-size:14px;font-weight:800}
+.tt-item.tcol span{font-size:12.5px;font-weight:700;opacity:.95}
+.tt-item.tcol:hover{filter:brightness(.97)!important}
+table.whole .wcard{text-shadow:none}
+/* teachers page: the name in the teacher's colour */
+.tq-name.tq-tcol{border-radius:7px;padding:1px 10px;border-inline-start:5px solid;font-weight:800}
+/* entry sheet: a known teacher's name shows in his colour */
+.es-in.es-tcol{border-radius:5px;border-inline-start:4px solid;font-weight:800}
+/* teacher card: header band in the teacher's colour */
+.tc4-head.tc4-tcol{border-bottom:4px solid;border-radius:12px 12px 0 0}
 </style>
 </head>
 <body>
 <div id="root"></div>
 <noscript>YARA TIMETABLE requires JavaScript.</noscript>
-<script src="app.js?v=1797009363"></script>
+<script src="app.js?v=1797009832"></script>
 </body>
 </html>
