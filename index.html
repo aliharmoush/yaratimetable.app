@@ -3129,11 +3129,28 @@ table.whole .wcard{text-shadow:none}
 .tc4-head.tc4-tcol{border-bottom:4px solid;border-radius:12px 12px 0 0}
 .tp-t b.tp-tcol{border-radius:6px;padding:0 8px;border-inline-start:4px solid;font-weight:800}
 table.whole .wcard{overflow:hidden;white-space:nowrap;text-overflow:clip}
+
+/* Dec 2026: bright lessons (full teacher colour, white text) */
+table.whole .wcard{text-shadow:0 1px 1px rgba(0,0,0,.28);box-shadow:0 1px 2px rgba(15,30,58,.22)}
+table.whole .wcard .wct{opacity:.95}
+.ucard span{text-shadow:0 1px 1px rgba(0,0,0,.28)}
+@media print{table.whole .wcard{text-shadow:none}}
+
+/* Dec 2026: programme card buttons with names, clear red delete */
+.pv-cf2{margin-top:8px}
+.pv-tx{font:inherit;font-weight:700;font-size:13.5px;border-radius:9px;padding:5px 11px;min-height:34px;margin:2px;margin-inline-end:6px;margin-inline-start:0;background:#fff;border:1.5px solid #CBD5E1;color:#0F1E3A;cursor:pointer;white-space:nowrap}
+.pv-tx:hover{background:#F1F5F9}
+.pv-delrow{display:flex;align-items:center;border-top:1px dashed #E2E8F0;margin-top:10px;padding-top:8px}
+.pv-del{font:inherit;font-weight:800;font-size:14px;border-radius:9px;padding:6px 12px;min-height:36px;background:#FEF2F2;color:#B91C1C;border:1.5px solid #FCA5A5;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.pv-del:hover{background:#FEE2E2;border-color:#EF4444}
+.pv-deldlg .pv-dl1{margin:0 0 6px;font-size:15px}
+.pv-dlnm{background:#FEF2F2;border:1.5px solid #FECACA;border-radius:10px;padding:8px 10px;font-weight:800;margin:0 0 10px}
+.pv-dlul{margin:0;padding-inline-start:20px;color:#334155}
 </style>
 </head>
 <body>
 <div id="root"></div>
 <noscript>YARA TIMETABLE requires JavaScript.</noscript>
-<script src="app.js?v=1797018942"></script>
+<script src="app.js?v=1797063197"></script>
 </body>
 </html>
